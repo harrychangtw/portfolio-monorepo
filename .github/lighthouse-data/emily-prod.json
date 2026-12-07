@@ -1,47 +1,47 @@
 {
-  "timestamp": "Fri, 04 Dec 2026 13:53:54 GMT",
+  "timestamp": "Mon, 07 Dec 2026 14:48:02 GMT",
   "desktop": {
     "/|EN": {
       "route": "/",
       "locale": "EN",
-      "perfScore": 59,
+      "perfScore": 60,
       "fcp": "0.5 s",
-      "lcp": "1.7 s",
+      "lcp": "1.6 s",
       "tbt": "1,210 ms",
       "cls": "0",
-      "si": "2.1 s"
+      "si": "2.2 s"
     },
     "/linktree|EN": {
       "route": "/linktree",
       "locale": "EN",
-      "perfScore": 93,
+      "perfScore": 94,
       "fcp": "0.5 s",
       "lcp": "1.7 s",
       "tbt": "30 ms",
       "cls": "0",
-      "si": "0.5 s"
+      "si": "0.6 s"
     }
   },
   "mobile": {
     "/|EN": {
       "route": "/",
       "locale": "EN",
-      "perfScore": 37,
+      "perfScore": 38,
       "fcp": "1.9 s",
       "lcp": "9.4 s",
-      "tbt": "134,300 ms",
+      "tbt": "133,970 ms",
       "cls": "0",
-      "si": "6.9 s"
+      "si": "6.2 s"
     },
     "/linktree|EN": {
       "route": "/linktree",
       "locale": "EN",
-      "perfScore": 65,
-      "fcp": "1.9 s",
-      "lcp": "9.1 s",
-      "tbt": "380 ms",
+      "perfScore": 69,
+      "fcp": "1.7 s",
+      "lcp": "9.4 s",
+      "tbt": "260 ms",
       "cls": "0",
-      "si": "2.3 s"
+      "si": "2.5 s"
     }
   }
 }
