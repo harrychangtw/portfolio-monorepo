@@ -1563,5 +1563,34 @@
       "致謝": "封面採用 Krøyer 的《Hip, Hip, Hurrah!》"
     },
     "tldr": "一年來平凡的照片，和落在上面的光"
+  },
+  "post/19-leave/en": {
+    "title": "Recommended Courses: On Paddles, Paperwork, and a Class I Never Took",
+    "locale": "en",
+    "tldr": "Leaving NTU after one semester, told through people and paperwork",
+    "shortName": "Leave of Absence",
+    "sections": {
+      "11:59": "Results day, and an interview question interrupted by the bell",
+      "The Paddle": "A semester of losing at ping-pong to patient friends",
+      "Pass>> Withdrawal>> Fail.": "A calculus teacher argues kindly against withdrawing",
+      "Ten Days": "Why now: a small team, supportive family, long detours home",
+      "The North Bench": "Counting last days on campus from a courtside bench",
+      "Recommended Courses": "The AI safety course still waiting in the catalog",
+      "Acknowledgments": "Jan Steen's painting, a calculus teacher, and December's company"
+    }
+  },
+  "post/19-leave/zh-TW": {
+    "title": "推薦課程：關於球拍、文書手續，和一門我沒修的課",
+    "locale": "zh-TW",
+    "tldr": "考進台大一年後休學，寫給這學期遇到的人",
+    "sections": {
+      "11:59": "放榜那天，和面試最後被鈴聲打斷的問題",
+      "球拍": "桌球一直很爛，朋友還是一直陪我打",
+      "Pass>> Withdrawal>> Fail.": "微積分老師用一個不等式勸我別停修",
+      "十天": "為什麼是現在，以及家人、朋友和繞遠路的下午",
+      "北邊的長椅": "在醉月湖球場邊，數著剩下的校園日子",
+      "推薦課程": "教授推薦的 AI 安全課，我始終沒修",
+      "致謝": "封面畫作，以及微積分老師和陪我繞路的人"
+    }
   }
 }
