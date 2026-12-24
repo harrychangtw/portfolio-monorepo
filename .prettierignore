@@ -1,0 +1,2 @@
+# Generated Prisma clients (gitignored per app, which Prettier does not read)
+apps/*/lib/generated/

@@ -13,7 +13,7 @@ locked: false
 
 At 11:53 on the morning of December 24, 2025, I recorded a voice memo. The transcript is mostly "ah."
 
-At 11:59 I recorded another, and this one has words in it: *Wait, I can't find it. All I see is online check-in. I have to log in again. Not this one, not this one, not this one — this one, this one — no, not this one.* I was staring at the enrollment check-in page, which is the page for people who already know. The results were somewhere else.
+At 11:59 I recorded another, and this one has words in it: _Wait, I can't find it. All I see is online check-in. I have to log in again. Not this one, not this one, not this one — this one, this one — no, not this one._ I was staring at the enrollment check-in page, which is the page for people who already know. The results were somewhere else.
 
 I logged in again. NTU CS. My dad almost screamed out loud. That's how my journal has it, "almost" included.
 
@@ -21,7 +21,7 @@ That day's journal entry actually opens two months earlier. Sometime in October,
 
 He was right about the first part. The instruction, however, has taken me a year.
 
-Twelve days before results day, I was the sixth person to walk into a room where the tables were arranged in a U shape, open end facing me. The full eight minutes are already in [a previous post](/blog/2025_12_24_ntu_cs_special_admission), so I won't repeat them. 
+Twelve days before results day, I was the sixth person to walk into a room where the tables were arranged in a U shape, open end facing me. The full eight minutes are already in [a previous post](/blog/2025_12_24_ntu_cs_special_admission), so I won't repeat them.
 
 Near the end, the professor sitting center-right — the one whose lab I had named on my application — let a beat of silence pass and asked if I had any questions for the remaining time.
 
@@ -61,7 +61,7 @@ I also attended classes. The ones I liked most are Chinese literature (which I a
 
 ## Pass>> Withdrawal>> Fail.
 
-It was a Wednesday. The three of us got the same dinner order: beef noodle soup — no beef, no noodles, just the broth — with shrimp dumplings dropped in instead. 
+It was a Wednesday. The three of us got the same dinner order: beef noodle soup — no beef, no noodles, just the broth — with shrimp dumplings dropped in instead.
 
 Somewhere between dumplings, I opened the Calculus 2 quiz results. 23 out of 50.
 
@@ -107,7 +107,7 @@ It has since become a small team of students working on language models. I'll sa
 
 In practice, my part is less grand than that sentence. Lately it has meant grant applications and Red Bull runs.
 
-Why now? Because windows close and people get hired. Of everything in play, my enrollment was the only part that could move. 
+Why now? Because windows close and people get hired. Of everything in play, my enrollment was the only part that could move.
 
 Early on, we agreed on how to hold it: picture the team ten times larger in ten years, and also barely lasting ten months, or ten days.
 
@@ -137,7 +137,7 @@ On December 4, a Friday, I went to eat with a few friends after physics and ende
 
 At the courts I ran into an acquaintance from EE. We went to the same elementary school — not even the same class — and he had somehow recognized me a month earlier at the 4×100 relay during sports day. (We won. There were two teams.) I was still mildly shocked he knew who I was. We traded a few words.
 
-Then I took a bench by the courts and sat there for two and a half hours, barely touching my phone. My friends were running pickup games with whoever called next — strangers rotating in and out, jump shots landing and missing, nobody keeping score too seriously.  The light was the kind I would normally get up and photograph, low and coming in sideways across the courts, with a wind off the lake. I stayed on the bench.
+Then I took a bench by the courts and sat there for two and a half hours, barely touching my phone. My friends were running pickup games with whoever called next — strangers rotating in and out, jump shots landing and missing, nobody keeping score too seriously. The light was the kind I would normally get up and photograph, low and coming in sideways across the courts, with a wind off the lake. I stayed on the bench.
 
 The only time I got up was to look for a bathroom. The auditorium was right behind me, and I had never been inside it. I found a big empty hall, and recognized it from the hero shot of a graduation video.
 
@@ -145,7 +145,7 @@ Somewhere in there I did the count: fewer than twenty-one days left on this camp
 
 Nobody on the court was counting anything.
 
-When the game broke up, I walked over to a bench on the north side of the lake, opened my laptop, and worked for the last thirty minutes of light. 
+When the game broke up, I walked over to a bench on the north side of the lake, opened my laptop, and worked for the last thirty minutes of light.
 
 Two weeks later, on a day when news from my own field made next year look a lot less certain than it had at breakfast, I stood for a minute and a half in front of the shop near our house that sells shaved ice in summer and hot grass jelly in winter. December still hadn't decided which it was; I ordered grass jelly anyway. A cardboard sign hung by the counter: 鹹湯圓, savory rice dumplings, in red across the top, black lettering underneath, lettered by hand and only barely straight. It wasn't keeping up with the news. Standing there in the rain, waiting for soft peanuts and red beans for my mom's bowl, neither was I.
 
@@ -171,6 +171,6 @@ I asked him what he'd recommend taking, and I was out the door before he finishe
 
 ## Acknowledgments
 
-- Title image: *A School for Boys and Girls* by Jan Steen, c. 1670, National Galleries of Scotland, Public Domain, [Link](https://www.nationalgalleries.org/art-and-artists/5676). Steen's schoolmaster sits in the middle of the room mending a pen while the lesson happens everywhere except at his desk. 
+- Title image: _A School for Boys and Girls_ by Jan Steen, c. 1670, National Galleries of Scotland, Public Domain, [Link](https://www.nationalgalleries.org/art-and-artists/5676). Steen's schoolmaster sits in the middle of the room mending a pen while the lesson happens everywhere except at his desk.
 - To my calculus teacher, for arguing the other side in twenty minutes, and for the last line.
 - To everyone who gave me an afternoon this December, and walked the long way with me.

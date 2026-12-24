@@ -171,6 +171,6 @@ locked: false
 
 ## 致謝
 
-- 封面照：*A School for Boys and Girls*，作者 Jan Steen，約 1670 年，National Galleries of Scotland，Public Domain，[Link](https://www.nationalgalleries.org/art-and-artists/5676)。Steen 筆下的老師坐在教室正中央削著羽毛筆，教室裡到處都在上這堂課，偏偏不在他那張桌子前。
+- 封面照：_A School for Boys and Girls_，作者 Jan Steen，約 1670 年，National Galleries of Scotland，Public Domain，[Link](https://www.nationalgalleries.org/art-and-artists/5676)。Steen 筆下的老師坐在教室正中央削著羽毛筆，教室裡到處都在上這堂課，偏偏不在他那張桌子前。
 - 謝謝我的微積分老師，在二十分鐘裡替另一個選擇說話，也謝謝最後那一行字。
 - 謝謝這個十二月，所有把下午分給我、陪我多繞路的人。
