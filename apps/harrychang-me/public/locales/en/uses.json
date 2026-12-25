@@ -8,7 +8,11 @@
       "items": [
         {
           "name": "Laptop",
-          "value": "M1 Max MacBook Pro 16"
+          "value": "M5 Max MacBook Pro 16 (OLED)"
+        },
+        {
+          "name": "Secondary",
+          "value": "M1 Max MacBook Pro 16 (2021), used via Universal Control"
         },
         {
           "name": "External Monitor",
@@ -113,11 +117,7 @@
         {
           "key": "cameras",
           "name": "Cameras",
-          "list": [
-            "LEICA M11-D",
-            "Fujifilm X-T5",
-            "Fujifilm X-Pro1"
-          ]
+          "list": ["LEICA M11-D", "Fujifilm X-T5", "Fujifilm X-Pro1"]
         },
         {
           "key": "lenses",
@@ -128,22 +128,19 @@
             "Sigma 18-50mm f/2.8",
             "7Artisans 35mm f/1.4",
             "Fujinon XF 100-400mm f/4.5-5.6",
-            "TTArtisan 50mm f/0.95"
+            "TTArtisan 50mm f/0.95",
+            "Summicron-M 35mm f/2"
           ]
         },
         {
           "key": "stabilizer",
           "name": "Stabilizer",
-          "list": [
-            "DJI RS 3 Mini"
-          ]
+          "list": ["DJI RS 3 Mini"]
         },
         {
           "key": "tripod",
           "name": "Tripod",
-          "list": [
-            "Ulanzi Zero Y"
-          ]
+          "list": ["Ulanzi Zero Y"]
         }
       ]
     }
@@ -159,7 +156,7 @@
         },
         {
           "name": "Terminal",
-          "value": "Warp"
+          "value": "Ghostty + zsh-autosuggestions (Atuin)"
         },
         {
           "name": "Launcher",
@@ -172,6 +169,10 @@
         {
           "name": "Networking",
           "value": "Tailscale"
+        },
+        {
+          "name": "AI Agents",
+          "value": "Claude Code + self-hosted GLM & DeepSeek"
         }
       ]
     },
@@ -179,16 +180,13 @@
       "title": "Design & Creative",
       "items": [
         {
-          "name": "UI/UX Design",
-          "value": "Figma"
-        },
-        {
-          "name": "Creative Suite",
-          "value": "Affinity Designer 2, Photo 2, & Publisher 2"
+          "name": "Design",
+          "value": "Affinity",
+          "url": "/blog/2025_12_14_affinity"
         },
         {
           "name": "Video Editing",
-          "value": "DaVinci Resolve Studio 20"
+          "value": "DaVinci Resolve Studio 21"
         },
         {
           "name": "3D Modeling",
@@ -209,27 +207,25 @@
         },
         {
           "name": "Communication",
-          "value": "Discord & Mattermost"
+          "value": "Slack, Discord & Mattermost"
         },
         {
           "name": "File Management",
-          "value": "Google Drive with custom Rclone scripting"
+          "value": "Google Drive with custom Rclone scripting",
+          "url": "https://github.com/harrychangtw/obsidian-vault-toolkit"
         },
         {
-          "name": "Alt-Tab",
-          "value": "Windows-style alt-tabbing for macOS"
+          "name": "Window Switcher",
+          "value": "Tabhop (self-built)",
+          "url": "https://github.com/harrychangtw/tabhop"
         },
         {
-          "name": "Stats",
-          "value": "Menubar system status manager"
+          "name": "Menu Bar Monitor",
+          "value": "Gust (self-built)"
         },
         {
-          "name": "Ice",
-          "value": "Open-source menu bar manager"
-        },
-        {
-          "name": "Onyx",
-          "value": "System cleaning utility"
+          "name": "System Cleaning",
+          "value": "Onyx"
         }
       ]
     }

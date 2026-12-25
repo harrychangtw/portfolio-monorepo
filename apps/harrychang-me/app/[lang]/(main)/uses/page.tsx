@@ -3,12 +3,14 @@
 import type { ReactNode } from "react";
 import { useLanguage } from "@portfolio/lib/contexts/language-context";
 import { ImageContainer } from "@portfolio/ui/image-container";
+import NavigationLink from "@portfolio/ui/navigation-link";
 
 interface UsesItem {
   name: string;
   key?: string;
   value: string | string[];
   list?: string | string[];
+  url?: string;
 }
 
 /* ── Section wrapper ────────────────────────────────────── */
@@ -43,9 +45,11 @@ function Section({
 function ItemRow({
   label,
   value,
+  url,
 }: {
   label: string;
   value: string | string[];
+  url?: string;
 }) {
   return (
     <div className="flex flex-col md:flex-row md:items-baseline justify-between gap-2 md:gap-4 py-4 first:pt-0 divider-subtle last:border-b-0">
@@ -62,6 +66,24 @@ function ItemRow({
               </span>
             ))}
           </div>
+        ) : url ? (
+          url.startsWith("/") ? (
+            <NavigationLink
+              href={url}
+              className="font-ibm-plex text-sm md:text-base text-primary leading-relaxed block underline decoration-[hsl(var(--secondary)/0.5)] decoration-1 underline-offset-[0.22em] transition-[text-decoration-color] duration-200 hover:decoration-[hsl(var(--accent))]"
+            >
+              {value}
+            </NavigationLink>
+          ) : (
+            <a
+              href={url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="link-external whitespace-normal font-ibm-plex text-sm md:text-base leading-relaxed"
+            >
+              {value}
+            </a>
+          )
         ) : (
           <span className="font-ibm-plex text-sm md:text-base text-primary leading-relaxed block">
             {value}
@@ -161,7 +183,12 @@ export default function UsesPage() {
           <div className="space-y-0">
             {(hardware?.coreWorkstation?.items || []).map(
               (item: UsesItem, i: number) => (
-                <ItemRow key={i} label={item.name} value={item.value} />
+                <ItemRow
+                  key={i}
+                  label={item.name}
+                  value={item.value}
+                  url={item.url}
+                />
               ),
             )}
           </div>
@@ -172,7 +199,12 @@ export default function UsesPage() {
           <div className="space-y-0">
             {(hardware?.office?.items || []).map(
               (item: UsesItem, i: number) => (
-                <ItemRow key={i} label={item.name} value={item.value} />
+                <ItemRow
+                  key={i}
+                  label={item.name}
+                  value={item.value}
+                  url={item.url}
+                />
               ),
             )}
           </div>
@@ -183,7 +215,12 @@ export default function UsesPage() {
           <div className="space-y-0">
             {(hardware?.homeServer?.items || []).map(
               (item: UsesItem, i: number) => (
-                <ItemRow key={i} label={item.name} value={item.value} />
+                <ItemRow
+                  key={i}
+                  label={item.name}
+                  value={item.value}
+                  url={item.url}
+                />
               ),
             )}
           </div>
@@ -209,7 +246,12 @@ export default function UsesPage() {
           <div className="space-y-0">
             {(software?.development?.items || []).map(
               (item: UsesItem, i: number) => (
-                <ItemRow key={i} label={item.name} value={item.value} />
+                <ItemRow
+                  key={i}
+                  label={item.name}
+                  value={item.value}
+                  url={item.url}
+                />
               ),
             )}
           </div>
@@ -220,7 +262,12 @@ export default function UsesPage() {
           <div className="space-y-0">
             {(software?.design?.items || []).map(
               (item: UsesItem, i: number) => (
-                <ItemRow key={i} label={item.name} value={item.value} />
+                <ItemRow
+                  key={i}
+                  label={item.name}
+                  value={item.value}
+                  url={item.url}
+                />
               ),
             )}
           </div>
@@ -231,7 +278,12 @@ export default function UsesPage() {
           <div className="space-y-0">
             {(software?.productivity?.items || []).map(
               (item: UsesItem, i: number) => (
-                <ItemRow key={i} label={item.name} value={item.value} />
+                <ItemRow
+                  key={i}
+                  label={item.name}
+                  value={item.value}
+                  url={item.url}
+                />
               ),
             )}
           </div>

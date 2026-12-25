@@ -8,7 +8,11 @@
       "items": [
         {
           "name": "主要電腦",
-          "value": "M1 Max MacBook Pro 16"
+          "value": "M5 Max MacBook Pro 16 (OLED)"
+        },
+        {
+          "name": "備用機",
+          "value": "M1 Max MacBook Pro 16 (2021)，以 Universal Control 連接使用"
         },
         {
           "name": "外接螢幕",
@@ -113,11 +117,7 @@
         {
           "key": "cameras",
           "name": "相機",
-          "list": [
-            "LEICA M11-D",
-            "Fujifilm X-T5",
-            "Fujifilm X-Pro1"
-          ]
+          "list": ["LEICA M11-D", "Fujifilm X-T5", "Fujifilm X-Pro1"]
         },
         {
           "key": "lenses",
@@ -128,22 +128,19 @@
             "Sigma 18-50mm f/2.8",
             "7Artisans 35mm f/1.4",
             "Fujinon XF 100-400mm f/4.5-5.6",
-            "TTArtisan 50mm f/0.95"
+            "TTArtisan 50mm f/0.95",
+            "Summicron-M 35mm f/2"
           ]
         },
         {
           "key": "stabilizer",
           "name": "穩定器",
-          "list": [
-            "DJI RS 3 Mini"
-          ]
+          "list": ["DJI RS 3 Mini"]
         },
         {
           "key": "tripod",
           "name": "腳架",
-          "list": [
-            "Ulanzi Zero Y"
-          ]
+          "list": ["Ulanzi Zero Y"]
         }
       ]
     }
@@ -159,7 +156,7 @@
         },
         {
           "name": "終端機",
-          "value": "Warp"
+          "value": "Ghostty + zsh-autosuggestions（Atuin）"
         },
         {
           "name": "啟動器",
@@ -172,6 +169,10 @@
         {
           "name": "VPN",
           "value": "Tailscale"
+        },
+        {
+          "name": "AI 代理",
+          "value": "Claude Code + 自架 GLM 與 DeepSeek"
         }
       ]
     },
@@ -179,16 +180,13 @@
       "title": "設計與創作",
       "items": [
         {
-          "name": "UI/UX 設計",
-          "value": "Figma"
-        },
-        {
-          "name": "創作軟體",
-          "value": "Affinity Designer 2, Photo 2, & Publisher 2"
+          "name": "設計",
+          "value": "Affinity",
+          "url": "/blog/2025_12_14_affinity_zh-tw"
         },
         {
           "name": "影片剪輯",
-          "value": "DaVinci Resolve Studio 20"
+          "value": "DaVinci Resolve Studio 21"
         },
         {
           "name": "CAD",
@@ -209,27 +207,25 @@
         },
         {
           "name": "通訊軟體",
-          "value": "Discord & Mattermost"
+          "value": "Slack、Discord 與 Mattermost"
         },
         {
           "name": "檔案管理",
-          "value": "Google Drive 搭配客製化 Rclone 腳本"
+          "value": "Google Drive 搭配客製化 Rclone 腳本",
+          "url": "https://github.com/harrychangtw/obsidian-vault-toolkit"
         },
         {
-          "name": "Alt-Tab",
-          "value": "在 macOS 上 Windows 風格的視窗切換"
+          "name": "視窗切換",
+          "value": "Tabhop（自製）",
+          "url": "https://github.com/harrychangtw/tabhop"
         },
         {
-          "name": "Stats",
-          "value": "在選單列顯示系統狀態的監控工具"
+          "name": "選單列監控",
+          "value": "Gust（自製）"
         },
         {
-          "name": "Ice",
-          "value": "開源的 Menu-bar 工具"
-        },
-        {
-          "name": "Onyx",
-          "value": "系統清理與維護工具"
+          "name": "系統清理",
+          "value": "Onyx"
         }
       ]
     }
